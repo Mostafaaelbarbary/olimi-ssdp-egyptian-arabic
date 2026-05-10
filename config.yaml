@@ -1,0 +1,26 @@
+project:
+  name: "olimi-ssdp-egyptian-arabic"
+  language: "Egyptian Arabic"
+  sample_rate: 16000
+
+paths:
+  prompts: "data/prompts/prompts.jsonl"
+  audio_dir: "data/audio"
+  reviewed: "data/reviewed/review.csv"
+  final_manifest: "data/final/final_manifest.jsonl"
+  logs_dir: "logs"
+
+tts:
+  provider: "edge-tts"
+  voice:  "ar-EG-ShakirNeural"
+  audio_format: "wav"
+  retry_count: 3
+
+quality:
+  min_duration_sec: 0.5
+  max_duration_sec: 15.0
+  min_rms: 0.005
+  max_silence_ratio: 0.45
+
+generation:
+  num_prompts: 25

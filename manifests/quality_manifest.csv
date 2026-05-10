@@ -1,0 +1,26 @@
+﻿id,text,dialect,category,source,audio_path,tts_voice,status,duration_sec,sample_rate,rms,silence_ratio,auto_quality_status,auto_quality_issues
+utt_0001,إيه الأخبار يا معلم؟,egyptian_arabic,egyptian_slang,template_seeded,data\audio\utt_0001.mp3,ar-EG-ShakirNeural,synthesized,2.496,24000,0.087338,0.49,review_needed,high_silence
+utt_0002,أنا عندي ميتينج أونلاين بعد شوية.,egyptian_arabic,code_switching,template_seeded,data\audio\utt_0002.mp3,ar-EG-ShakirNeural,synthesized,3.288,24000,0.092845,0.438,pass,
+utt_0003,إنت رايح فين دلوقتي؟,egyptian_arabic,daily_conversation,template_seeded,data\audio\utt_0003.mp3,ar-EG-ShakirNeural,synthesized,2.616,24000,0.082699,0.568,review_needed,high_silence
+utt_0004,خلينا نشوف حل تاني.,egyptian_arabic,egyptian_slang,template_seeded,data\audio\utt_0004.mp3,ar-EG-ShakirNeural,synthesized,2.76,24000,0.084819,0.517,review_needed,high_silence
+utt_0005,افتح الأبلكيشن وسجل دخول.,egyptian_arabic,code_switching,template_seeded,data\audio\utt_0005.mp3,ar-EG-ShakirNeural,synthesized,3.12,24000,0.083492,0.494,review_needed,high_silence
+utt_0006,هو قالك تيجي الساعة كام؟,egyptian_arabic,edge_cases,template_seeded,data\audio\utt_0006.mp3,ar-EG-ShakirNeural,synthesized,2.76,24000,0.091454,0.548,review_needed,high_silence
+utt_0007,رقمي الجديد صفر عشرة اتنين تلاتة أربعة خمسة ستة سبعة.,egyptian_arabic,numbers_and_dates,template_seeded,data\audio\utt_0007.mp3,ar-EG-ShakirNeural,synthesized,4.416,24000,0.090079,0.413,pass,
+utt_0008,عامل إيه يا صاحبي؟,egyptian_arabic,daily_conversation,template_seeded,data\audio\utt_0008.mp3,ar-EG-ShakirNeural,synthesized,2.64,24000,0.086663,0.497,review_needed,high_silence
+utt_0009,طب ما تجرب تقفل وتفتح تاني.,egyptian_arabic,edge_cases,template_seeded,data\audio\utt_0009.mp3,ar-EG-ShakirNeural,synthesized,3.192,24000,0.085509,0.521,review_needed,high_silence
+utt_0010,مش عارف أقولك إيه بصراحة.,egyptian_arabic,edge_cases,template_seeded,data\audio\utt_0010.mp3,ar-EG-ShakirNeural,synthesized,3.168,24000,0.084761,0.481,review_needed,high_silence
+utt_0011,الاجتماع يوم الخميس الجاي.,egyptian_arabic,numbers_and_dates,template_seeded,data\audio\utt_0011.mp3,ar-EG-ShakirNeural,synthesized,2.832,24000,0.09003,0.49,review_needed,high_silence
+utt_0012,عملت أبديت للسيستم إمبارح.,egyptian_arabic,code_switching,template_seeded,data\audio\utt_0012.mp3,ar-EG-ShakirNeural,synthesized,3.144,24000,0.08493,0.52,review_needed,high_silence
+utt_0013,الموضوع ده مش ظابط معايا.,egyptian_arabic,egyptian_slang,template_seeded,data\audio\utt_0013.mp3,ar-EG-ShakirNeural,synthesized,2.976,24000,0.093496,0.498,review_needed,high_silence
+utt_0014,أنا اتولدت سنة ألف تسعمية خمسة وتسعين.,egyptian_arabic,numbers_and_dates,template_seeded,data\audio\utt_0014.mp3,ar-EG-ShakirNeural,synthesized,4.416,24000,0.095353,0.41,pass,
+utt_0015,آه، لأ، ممكن بعدين.,egyptian_arabic,edge_cases,template_seeded,data\audio\utt_0015.mp3,ar-EG-ShakirNeural,synthesized,4.008,24000,0.077914,0.651,review_needed,high_silence
+utt_0016,النت عندي بطيء جدًا.,egyptian_arabic,code_switching,template_seeded,data\audio\utt_0016.mp3,ar-EG-ShakirNeural,synthesized,2.712,24000,0.084758,0.528,review_needed,high_silence
+utt_0017,الفاتورة طلعت بمية وخمسين جنيه.,egyptian_arabic,numbers_and_dates,template_seeded,data\audio\utt_0017.mp3,ar-EG-ShakirNeural,synthesized,3.648,24000,0.088106,0.477,review_needed,high_silence
+utt_0018,ابعتلي اللينك على الواتساب.,egyptian_arabic,code_switching,template_seeded,data\audio\utt_0018.mp3,ar-EG-ShakirNeural,synthesized,2.64,24000,0.084056,0.559,review_needed,high_silence
+utt_0019,أنا وصلت البيت خلاص.,egyptian_arabic,daily_conversation,template_seeded,data\audio\utt_0019.mp3,ar-EG-ShakirNeural,synthesized,2.616,24000,0.084556,0.519,review_needed,high_silence
+utt_0020,استنى عليا خمس دقايق.,egyptian_arabic,daily_conversation,template_seeded,data\audio\utt_0020.mp3,ar-EG-ShakirNeural,synthesized,2.712,24000,0.097295,0.534,review_needed,high_silence
+utt_0021,أنا مش مركز خالص النهارده.,egyptian_arabic,egyptian_slang,template_seeded,data\audio\utt_0021.mp3,ar-EG-ShakirNeural,synthesized,3.144,24000,0.088538,0.474,review_needed,high_silence
+utt_0022,الدنيا زحمة جدًا في الشارع.,egyptian_arabic,egyptian_slang,template_seeded,data\audio\utt_0022.mp3,ar-EG-ShakirNeural,synthesized,3.048,24000,0.089857,0.484,review_needed,high_silence
+utt_0023,معادي الساعة خمسة ونص.,egyptian_arabic,numbers_and_dates,template_seeded,data\audio\utt_0023.mp3,ar-EG-ShakirNeural,synthesized,2.976,24000,0.090371,0.442,pass,
+utt_0024,الجو حر أوي النهارده.,egyptian_arabic,daily_conversation,template_seeded,data\audio\utt_0024.mp3,ar-EG-ShakirNeural,synthesized,2.688,24000,0.086458,0.505,review_needed,high_silence
+utt_0025,يعني هو الموضوع بسيط بس محتاج تركيز.,egyptian_arabic,edge_cases,template_seeded,data\audio\utt_0025.mp3,ar-EG-ShakirNeural,synthesized,4.104,24000,0.095576,0.411,pass,

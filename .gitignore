@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+logs/
+
+data/audio/
+data/prompts/
+data/reviewed/
+
+!sample_dataset/
